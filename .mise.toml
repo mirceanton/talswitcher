@@ -16,7 +16,7 @@ golangci-lint = "2.15.0"
 # CI Tools
 # =================================================================================================
 "aqua:rhysd/actionlint" = "1"
-"shellcheck" = "0.11"
+"shellcheck" = "0.12.0"
 "github:caarlos0/svu" = "latest"
 
 [settings]
